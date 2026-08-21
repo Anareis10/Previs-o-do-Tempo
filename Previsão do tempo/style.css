@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Roboto, sans-serif;
+    background-color: #e8f4ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background-color: #ffffff;
+    width: 800px;
+    padding: 30px;
+    border-radius: 15px;
+    margin-left: 10px;
+}
+
+.busca {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.busca input {
+    flex: 1;
+    width: 1px;
+    padding: 10px;
+    background-color: #f5f9fc;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.busca button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2980b9;
+    color: white;
+    cursor: pointer;
+}
+
+.busca button:hover {
+    background-color: #1f6391;
+}
+
+.titulo__principal{
+    display: flex;
+}
+
+h1{
+    margin-bottom: 10px;
+}
+
+.titulo{
+    font-size: 16px;
+    color: #2A2B2D;
+    font-weight: 500;
+}
+
+.descricao{
+    font-size: 15px;
+    color: #565759;
+}
+
+.icones{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    gap: 15px;
+}
+
+.parte__dia{
+    font-size: 14px;
+    color: #808080;
+    margin: 10px 0px 0px;
+}
+
+.cards{
+    padding: 16px 18px;
+    background-color: #F6F6F6;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    border-radius: 10px;
+}
+
+.coluna{
+    padding: 0px 12px 0px 0px;
+    border-right: 1px solid #dad2d2;
+    margin: 0px 0px 10px 0px;
+    margin-right: 20px;
+}
+
+.linha{
+    border: none;
+}
+
+.nome{
+    display: flex;
+    gap: 5px;
+}
+
+.titulo__coluna{
+    font-size: 16px;
+    color: #2A2B2D;
+    font-weight: 600;
+}
+
+.informacao{
+    display: flex;
+    gap: 5px;
+}
+
+.min{
+    font-size: 16px;
+    color: #0380CC;
+}
+
+.max{
+    font-size: 16px;
+    color: #E2251A;
+}
+
+.vento{
+    font-size: 16px;
+    color: #445566;
+}
+
+.chuva{
+    font-size: 16px;
+    color: #445566;
+}
+
+.chuva__img{
+    padding: 8px 10px;
+}
