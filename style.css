@@ -142,3 +142,33 @@ h1{
 .chuva__img{
     padding: 8px 10px;
 }
+
+body.sol{
+    background-image: url(./Sol.jpg);
+    height: 100vh;
+    background-size: cover;
+}
+
+body.chuva{
+    background-image: url(./chuva.avif);
+    height: 100vh;
+    background-size: cover;
+}
+
+body.nublado{
+    background-image: url(./nublado.avif);
+    height: 100vh;
+    background-size: cover;
+}
+
+body.neve{
+    background-image: url(./neve.avif);
+    height: 100vh;
+    background-size: cover;
+}
+
+body.frio{
+    background-image: url(./frio.avif);
+    height: 100vh;
+    background-size: cover;
+}
